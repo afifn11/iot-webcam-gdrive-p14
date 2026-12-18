@@ -1,0 +1,25 @@
+# Kredensial sensitif & konfigurasi lokal (JANGAN pernah di-commit)
+.env
+credentials.json
+token.json
+client_secret*.json
+
+# Hasil tangkapan gambar & log
+captures/*
+!captures/.gitkeep
+logs/
+
+# Python virtual environment & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
